@@ -33,25 +33,11 @@ export const heroSlides = [
 
 // Social media links
 export const socialLinks = [
-  {
-    name: 'Facebook',
-    url: 'https://facebook.com/aljorydevelopments',
-    icon: 'facebook',
-    ariaLabel: 'Visit our Facebook page',
-  },
-  {
-    name: 'WhatsApp',
-    url: 'https://wa.me/1234567890',
-    icon: 'whatsapp',
-    ariaLabel: 'Contact us on WhatsApp',
-  },
-  {
-    name: 'TikTok',
-    url: 'https://tiktok.com/@aljorydevelopments',
-    icon: 'tiktok',
-    ariaLabel: 'Follow us on TikTok',
-  },
+  { name: 'Facebook', icon: 'facebook', url: 'https://facebook.com', ariaLabel: 'Facebook' },
+  { name: 'WhatsApp', icon: 'whatsapp', url: 'https://wa.me/201234567890', ariaLabel: 'WhatsApp' },
+  { name: 'TikTok', icon: 'tiktok', url: 'https://tiktok.com/@yourpage', ariaLabel: 'TikTok' },
 ]
+
 
 // Company information
 export const companyInfo = {

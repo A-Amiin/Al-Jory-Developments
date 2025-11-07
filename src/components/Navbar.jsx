@@ -85,7 +85,7 @@ const Navbar = () => {
               e.stopPropagation()
               toggleMenu()
             }}
-            className="md:hidden flex flex-col justify-center items-center w-10 h-10 space-y-1.5 focus:outline-none focus:ring-2 focus:ring-accent rounded"
+            className="md:hidden flex flex-col justify-center items-center w-10 h-10 space-y-1.5 focus:outline-none focus:ring-2 rounded"
             aria-label="Toggle menu"
             aria-expanded={isMenuOpen}
           >
