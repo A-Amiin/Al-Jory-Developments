@@ -13,18 +13,21 @@ export const heroSlides = [
     title: 'Building Dreams, Creating Communities',
     subtitle: 'Excellence in Real Estate Development',
     description: 'Transforming visions into reality with innovative design and quality construction.',
+    image: "/slide1.png",
   },
   {
     id: 2,
     title: 'Sustainable Development',
     subtitle: 'Building for the Future',
     description: 'Creating environmentally responsible developments that stand the test of time.',
+    image: "/slide2.jpg",
   },
   {
     id: 3,
     title: 'Prime Locations',
     subtitle: 'Strategic Property Investments',
     description: 'Handpicked locations that offer exceptional value and growth potential.',
+    image: "/slide3.jpg",
   },
 ]
 
