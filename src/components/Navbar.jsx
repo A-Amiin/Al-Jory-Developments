@@ -27,25 +27,29 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-white shadow-md py-4'
-          : 'bg-transparent py-4'
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
+        ? 'bg-white shadow-md py-4'
+        : 'bg-transparent py-4'
+        }`}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex-shrink-0">
+          <div className="w-36 h-16 overflow-hidden flex items-center justify-center">
             <a
               href="#home"
               onClick={(e) => handleNavClick(e, '#home')}
-              className="text-2xl font-bold text-primary no-underline"
               aria-label="Al-Jory Developments Home"
+              className="block"
             >
-              Al-Jory
+              <img
+                src="/slide1.png"
+                alt="Al-Jory logo"
+                className="w-full h-full object-contain"
+              />
             </a>
           </div>
+
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-8">
@@ -86,28 +90,24 @@ const Navbar = () => {
             aria-expanded={isMenuOpen}
           >
             <span
-              className={`block w-6 h-0.5 bg-primary transition-all duration-300 ${
-                isMenuOpen ? 'rotate-45 translate-y-2' : ''
-              }`}
+              className={`block w-6 h-0.5 bg-primary transition-all duration-300 ${isMenuOpen ? 'rotate-45 translate-y-2' : ''
+                }`}
             />
             <span
-              className={`block w-6 h-0.5 bg-primary transition-all duration-300 ${
-                isMenuOpen ? 'opacity-0' : 'opacity-100'
-              }`}
+              className={`block w-6 h-0.5 bg-primary transition-all duration-300 ${isMenuOpen ? 'opacity-0' : 'opacity-100'
+                }`}
             />
             <span
-              className={`block w-6 h-0.5 bg-primary transition-all duration-300 ${
-                isMenuOpen ? '-rotate-45 -translate-y-2' : ''
-              }`}
+              className={`block w-6 h-0.5 bg-primary transition-all duration-300 ${isMenuOpen ? '-rotate-45 -translate-y-2' : ''
+                }`}
             />
           </button>
         </div>
 
         {/* Mobile Menu */}
         <div
-          className={`md:hidden mt-4 overflow-hidden transition-all duration-300 ${
-            isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
-          }`}
+          className={`md:hidden mt-4 overflow-hidden transition-all duration-300 ${isMenuOpen ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'
+            }`}
         >
           <div className="flex flex-col space-y-4 bg-white rounded-lg p-4 shadow-lg">
             {navLinks.map((link) => (
