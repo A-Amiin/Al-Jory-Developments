@@ -59,7 +59,7 @@ const Hero = () => {
                   <a
                     href="#about"
                     onClick={(e) => handleNavClick(e, '#about')}
-                    className="bg-white/10 hover:bg-white/20 text-white border-2 border-white px-8 py-4 rounded-lg text-lg font-semibold transition-all duration-300 transform hover:scale-105 no-underline backdrop-blur-sm"
+                    className="bg-white/10 hover:bg-white/20 text-white border-2 px-8 py-4 rounded-lg text-lg font-semibold transition-all duration-300 transform hover:scale-105 no-underline backdrop-blur-sm"
                   >
                     Learn More
                   </a>
